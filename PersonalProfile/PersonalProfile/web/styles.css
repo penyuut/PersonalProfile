@@ -1,0 +1,112 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Nov 8, 2025, 2:21:44 PM
+    Author     : USER
+*/
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #b3e5fc; /* Softer pastel sky-blue */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #01579b; /* Dark blue text for readability */
+}
+
+.container {
+    background: #ffffff; /* White card */
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 400px;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    color: #0288d1; /* Darker sky-blue for headings */
+    margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 10px;
+    color: #01579b; /* Dark blue so it's visible */
+    font-weight: 500;
+}
+
+/* Inputs and Textarea */
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border-radius: 8px;
+    border: 1px solid #81d4fa; /* Light sky blue border */
+    background: #e1f5fe; /* Pastel input background */
+    color: #01579b; /* Dark text */
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid #0288d1; /* Darker blue on focus */
+}
+
+/* Submit button */
+button {
+    margin-top: 15px;
+    width: 100%;
+    background-color: #29b6f6; /* Sky blue button */
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0288d1; /* Darker blue on hover */
+}
+
+/* Profile card styling */
+.profile-card {
+    background: #ffffff; /* White card */
+    border-radius: 15px;
+    padding: 30px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    color: #01579b; /* Dark text for readability */
+}
+
+.profile-card h1 {
+    color: #0288d1;
+    margin-bottom: 15px;
+}
+
+.profile-card h3 {
+    color: #29b6f6;
+    margin-top: 20px;
+}
+
+.profile-card p {
+    margin: 5px 0;
+}
+
+/* Profile image */
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid #29b6f6;
+    margin-bottom: 20px;
+}
+
+
